@@ -99,7 +99,7 @@ export default function MyProducts() {
               {products.map(product => (
                 <tr key={product._id}>
                   <td className="product-name">{product.name}</td>
-                  <td className="price">${product.price.toFixed(2)}</td>
+                  <td className="price">₹{product.price.toFixed(2)}</td>
                   <td className="stock">{product.stock}</td>
                   <td className="category">{product.category}</td>
                   <td className="rating">

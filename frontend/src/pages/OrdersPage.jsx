@@ -89,7 +89,7 @@ export default function OrdersPage() {
                 </div>
                 <div className="detail-row">
                   <span className="label">Total:</span>
-                  <span>${order.totalAmount.toFixed(2)}</span>
+                  <span>₹{order.totalAmount.toFixed(2)}</span>
                 </div>
                 <div className="detail-row">
                   <span className="label">Items:</span>
@@ -109,7 +109,7 @@ export default function OrdersPage() {
                   <div key={idx} className="item">
                     <span>{item.name}</span>
                     <span>x{item.quantity}</span>
-                    <span>${(item.price * item.quantity).toFixed(2)}</span>
+                    <span>₹{(item.price * item.quantity).toFixed(2)}</span>
                   </div>
                 ))}
               </div>

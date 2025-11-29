@@ -92,7 +92,7 @@ export default function ProductDetail() {
           <p className="description">{product.description}</p>
 
           <div className="price-section">
-            <span className="price">${product.price}</span>
+            <span className="price">₹{product.price}</span>
             <span className="stock">
               Stock: {product.stock > 0 ? product.stock : 'Out of Stock'}
             </span>

@@ -95,7 +95,7 @@ export default function CartPage({ setCartCount }) {
               />
               <div className="item-details">
                 <h3>{item.productId.name}</h3>
-                <p className="item-price">${item.productId.price}</p>
+                <p className="item-price">₹{item.productId.price}</p>
               </div>
               <div className="quantity-control">
                 <button onClick={() => handleUpdateQuantity(item.productId._id, item.quantity - 1)}>
@@ -111,7 +111,7 @@ export default function CartPage({ setCartCount }) {
                 </button>
               </div>
               <div className="item-total">
-                ${(item.productId.price * item.quantity).toFixed(2)}
+                ₹{(item.productId.price * item.quantity).toFixed(2)}
               </div>
               <button 
                 onClick={() => handleRemoveItem(item.productId._id)}
@@ -127,7 +127,7 @@ export default function CartPage({ setCartCount }) {
           <h2>Order Summary</h2>
           <div className="summary-row">
             <span>Subtotal:</span>
-            <span>${calculateTotal()}</span>
+            <span>₹{calculateTotal()}</span>
           </div>
           <div className="summary-row">
             <span>Shipping:</span>
@@ -135,7 +135,7 @@ export default function CartPage({ setCartCount }) {
           </div>
           <div className="summary-row total">
             <span>Total:</span>
-            <span>${calculateTotal()}</span>
+            <span>₹{calculateTotal()}</span>
           </div>
           <button 
             onClick={() => navigate('/checkout')}
